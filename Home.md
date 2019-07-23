@@ -74,42 +74,46 @@ The dependent binary variable we use is to be related with other independent var
 
 ![](https://github.com/chaitanyasailesh/DL-LAB/blob/master/lab2/documentation/2-2.png)
 
-2b.
+2b)
 
-loss and accuracy graphs
+loss and accuracy graphs for training and validation 
 ![](https://github.com/chaitanyasailesh/DL-LAB/blob/master/lab2/documentation/2-3.png)
 
 
-2c.
+2c)
 
-Changing 3 hyper parameters and observing the accuracy
 
-i. when activation function is changed from 'softmax' to 'sigmoid'
 
-**Accuracy decreases **and loss increases.
+(i) Activation function updated to sigmoid
+
+we observe decrease in accuracy and increase in loss.
 ![](https://github.com/chaitanyasailesh/DL-LAB/blob/master/lab2/documentation/2-4.png)
 
 ![](https://github.com/chaitanyasailesh/DL-LAB/blob/master/lab2/documentation/2-5.png)
 
 ![](https://github.com/chaitanyasailesh/DL-LAB/blob/master/lab2/documentation/2-6.png)
 
-ii.when epochs are decreased from 100 to 50
-Accuracy decreases and loss increases.
+(ii) epochs lowered to 50 then
+we observe decrease in accuracy and increase in loss.
 ![](https://github.com/chaitanyasailesh/DL-LAB/blob/master/lab2/documentation/2-7.png)
 
 ![](https://github.com/chaitanyasailesh/DL-LAB/blob/master/lab2/documentation/2-8.png)
 
 ![](https://github.com/chaitanyasailesh/DL-LAB/blob/master/lab2/documentation/2-9.png)
 
-iii. when optimizer is changed from Adam to SGD
-Accurcacy decreases and loss increases.
+(iii) optimizer updated to SGD then loss increases and the accuracy is decreased.
+
 
 ![](https://github.com/chaitanyasailesh/DL-LAB/blob/master/lab2/documentation/2-10.png)
 
 ![](https://github.com/chaitanyasailesh/DL-LAB/blob/master/lab2/documentation/2-11.png)
 
 ![](https://github.com/chaitanyasailesh/DL-LAB/blob/master/lab2/documentation/2-12.png)
-3.
+
+(3)Convolutional Neural Network model 👎 
+Here we used spam dataset
+Convolutional Neural Network is an artificial one which don’t form a cycle between the nodes connections. In this network the research revealed that they had a receptive field in the cortex of the neurons.
+ Here we used the spam data set . Here we used padding and label encoder. Label encoder changes the data from the csv file to the machine understandable language
 
 ![](https://github.com/chaitanyasailesh/DL-LAB/blob/master/lab2/documentation/3-1.png)
 
@@ -117,13 +121,19 @@ Accurcacy decreases and loss increases.
 
 ![](https://github.com/chaitanyasailesh/DL-LAB/blob/master/lab2/documentation/3-3.png)
 
-4.
+
+(4)
+Long short term memory(LSTM):-
+ It is an artificial form of RNN. The important aspect of Long short term memory is cell state. LSTM can’t add or delete information to the cell state, it can be done by the gates which are regulated carefully.
+Here we used  lstm_out in the program which is used for the changing of vector sequence into single size of vector
 
 ![](https://github.com/chaitanyasailesh/DL-LAB/blob/master/lab2/documentation/4-1.png)
 
 ![](https://github.com/chaitanyasailesh/DL-LAB/blob/master/lab2/documentation/4-2.png)
-5. 
 
-6.![](https://github.com/chaitanyasailesh/DL-LAB/blob/master/lab2/documentation/6th.png)
+(5) CNN model is better for text classification when compared to LSTM since we got slightly better accuracy (98.2) for CNN where as LSTM has an accuracy of (98.1) when we took epoch size as 6 and batch size as 256 .
+
+6.
+![](https://github.com/chaitanyasailesh/DL-LAB/blob/master/lab2/documentation/6th.png)
   ![](https://github.com/chaitanyasailesh/DL-LAB/blob/master/lab2/documentation/6-2.png)
   ![](https://github.com/chaitanyasailesh/DL-LAB/blob/master/lab2/documentation/6-3.png)
