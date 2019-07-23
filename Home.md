@@ -12,46 +12,31 @@ member 3:- Raziuddin Ahamed
  Id:- 34
 
 1.
-Implementing Linear Regression
-Dataset used: crimedata.csv
+we have Implemented Linear Regression using california dataset
 
-Contains 500+ records with 14 columns
-
-First 13 columns are taken as features and last column 'medv' as target.
-
-A Keras Sequential model is created with following features and it is evaluated.
-
-train data: 70% & test data: 30%
-
-3 layers with activation functions: 'tanh', 'relu', 'relu'
-
-optimizer: SGD()
-
-learning rate: 0.1
-
-epochs: 25
+In this we used the target variable as a dependent variable with the other independent variables that are available in the data that we took.
 ![](https://github.com/chaitanyasailesh/DL-LAB/blob/master/lab2/documentation/1.png)
 ![](https://github.com/chaitanyasailesh/DL-LAB/blob/master/lab2/documentation/1-1.png)
 
 
-1a.
-Plots for Loss and MAE are visualised on the Tensorboard.
+1 a)
+Loss and Accuracy graphs:-
 Training
 ![](https://github.com/chaitanyasailesh/DL-LAB/blob/master/lab2/documentation/1-2.png)
 Validation
 ![](https://github.com/chaitanyasailesh/DL-LAB/blob/master/lab2/documentation/1-3.png)
 
-1b.
-i. when learning rate is changed from 0.1 to 0.01
-Loss increases slightly and accuracy decreases slightly.
+1 b)
+i) learning rate is changed to 0.01
+there is minute increase in loss and accuracy is almost same.
 ![](https://github.com/chaitanyasailesh/DL-LAB/blob/master/lab2/documentation/1-4.png)
 
 ![](https://github.com/chaitanyasailesh/DL-LAB/blob/master/lab2/documentation/1-5.png)
 
 ![](https://github.com/chaitanyasailesh/DL-LAB/blob/master/lab2/documentation/1-6.png)
 
-ii. when batch size is changed from 256 to 64
-Accuracy increases and loss decreases.
+ii) Batch size is changed to 256
+     due to this there is increase in accuracy and decrease in loss
 ![](https://github.com/chaitanyasailesh/DL-LAB/blob/master/lab2/documentation/1-7.png)
 
 ![](https://github.com/chaitanyasailesh/DL-LAB/blob/master/lab2/documentation/1-8.png)
@@ -61,8 +46,8 @@ Accuracy increases and loss decreases.
 ![](https://github.com/chaitanyasailesh/DL-LAB/blob/master/lab2/documentation/1-10.png)
 
 
-iii. when optimizer is changed Adam to SGD
-Loss increases and Accuracy decreases.
+iii) SGD optimizer is used here
+ increase in loss and  decrease in accuracy.
 ![](https://github.com/chaitanyasailesh/DL-LAB/blob/master/lab2/documentation/1-11.png)
 
 ![](https://github.com/chaitanyasailesh/DL-LAB/blob/master/lab2/documentation/1-12.png)
@@ -70,8 +55,7 @@ Loss increases and Accuracy decreases.
 ![](https://github.com/chaitanyasailesh/DL-LAB/blob/master/lab2/documentation/1-13.png)
 
 ![](https://github.com/chaitanyasailesh/DL-LAB/blob/master/lab2/documentation/1-14.png)
-iv. when activation function is changed 'tanh' to 'sigmoid'
-Accuracy increases and loss decreases.
+iv) when the sigmoid activation function is used, there is increase in accuracy and decrease in loss.
 ![](https://github.com/chaitanyasailesh/DL-LAB/blob/master/lab2/documentation/1-15.png)
 
 ![](https://github.com/chaitanyasailesh/DL-LAB/blob/master/lab2/documentation/1-16.png)
@@ -82,38 +66,17 @@ Accuracy increases and loss decreases.
 
 
 2.
-**Implementing Logistic regression **
+Here in logistic regression the dependent target variable we choose is to be binary which may be either 0 or 1. 
+The dependent binary variable we use is to be related with other independent variables.
 
-Dataset used: heart.csv
 
-Contains 300+ records with 14 columns
-
-First 13 columns are taken as features and last column 'target' as target.
-
-2a.
-
-Data is normalized in the range of [0,1] before fed into the model.
-
-Then it is converted to categorical values.
-
-A Keras Sequential model is created with following features to implement Logistic regresion and it is evaluated.
-
-train data: 75% & test data: 25%
-
-4 layers with activation functions: 'relu', 'tanh', 'relu', 'softmax'
-
-optimizer: Adam()
-
-learning rate: 0.01
-
-epochs: 100
 ![](https://github.com/chaitanyasailesh/DL-LAB/blob/master/lab2/documentation/2-1.png)
 
 ![](https://github.com/chaitanyasailesh/DL-LAB/blob/master/lab2/documentation/2-2.png)
 
 2b.
 
-Plots for Loss and Accuracy are displayed on Tensorboard
+loss and accuracy graphs
 ![](https://github.com/chaitanyasailesh/DL-LAB/blob/master/lab2/documentation/2-3.png)
 
 
@@ -148,59 +111,19 @@ Accurcacy decreases and loss increases.
 ![](https://github.com/chaitanyasailesh/DL-LAB/blob/master/lab2/documentation/2-12.png)
 3.
 
-Build a CNN model to implement text classification
-
-Dataset used:- spam dataset
-
-two fields in the dataset :- category and message
-message is the text and category is the target column and then data preprocessing is done
-A CNN model is then created with 3 layers.
-activation functions: 'relu', 'relu', 'sigmoid'
-optimiser:-RMSprop
-batch size:-40
-epochs:-8
-Model is evaluated for accuracy and is saved finally.
 ![](https://github.com/chaitanyasailesh/DL-LAB/blob/master/lab2/documentation/3-1.png)
 
 ![](https://github.com/chaitanyasailesh/DL-LAB/blob/master/lab2/documentation/3-2.png)
 
-4.Build a LSTM model to implement text classification
-Dataset used:- spam dataset
-two fields in the dataset :- category and message
-message is the text and category is the target column and then data preprocessing is done
-optimiser:-adam
-Model is evaluated for accuracy and is saved finally.
+![](https://github.com/chaitanyasailesh/DL-LAB/blob/master/lab2/documentation/3-3.png)
+
+4.
 
 ![](https://github.com/chaitanyasailesh/DL-LAB/blob/master/lab2/documentation/4-1.png)
+
 ![](https://github.com/chaitanyasailesh/DL-LAB/blob/master/lab2/documentation/4-2.png)
+5. 
 
-5. CNN is better model than LSTM to obtain better accuracy for text classification with almost same features (learning rate, epochs, batch size).
-
-6.Build a CNN model to implement Image classification
-
-Dataset : 10-monkey-species.zip
-
-dataset is unzipped initially into training.zip and validation.zip and finally into images.
-Loaded into a dataframe after preprocessing.
-
-Monkey labels are mapped to individual values.
-
-All the images are grouped according to labels and stored in a dictionary.
-
-Then a model is created by adding a layer with 'softmax' activation function and with 10 hidden layers.
-
-batch size: 8
-
-classes: 10
-
-optimizer: RMSProp()
-
-epochs: 100
-
-![](https://github.com/chaitanyasailesh/DL-LAB/blob/master/lab2/documentation/6-1.png)
-![](https://github.com/chaitanyasailesh/DL-LAB/blob/master/lab2/documentation/6-2.png)
-![](https://github.com/chaitanyasailesh/DL-LAB/blob/master/lab2/documentation/6-3.png)
-![](https://github.com/chaitanyasailesh/DL-LAB/blob/master/lab2/documentation/6-4.png)
-
-
-
+6.![](https://github.com/chaitanyasailesh/DL-LAB/blob/master/lab2/documentation/6th.png)
+  ![](https://github.com/chaitanyasailesh/DL-LAB/blob/master/lab2/documentation/6-2.png)
+  ![](https://github.com/chaitanyasailesh/DL-LAB/blob/master/lab2/documentation/6-3.png)
