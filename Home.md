@@ -174,6 +174,32 @@ Model is evaluated for accuracy and is saved finally.
 ![](https://github.com/chaitanyasailesh/DL-LAB/blob/master/lab2/documentation/4-2.png)
 
 5. CNN is better model than LSTM to obtain better accuracy for text classification with almost same features (learning rate, epochs, batch size).
-6.
+
+6.Build a CNN model to implement Image classification
+
+Dataset : 10-monkey-species.zip
+
+dataset is unzipped initially into training.zip and validation.zip and finally into images.
+Loaded into a dataframe after preprocessing.
+
+Monkey labels are mapped to individual values.
+
+All the images are grouped according to labels and stored in a dictionary.
+
+Then a model is created by adding a layer with 'softmax' activation function and with 10 hidden layers.
+
+batch size: 8
+
+classes: 10
+
+optimizer: RMSProp()
+
+epochs: 100
+
+![](https://github.com/chaitanyasailesh/DL-LAB/blob/master/lab2/documentation/6-1.png)
+![](https://github.com/chaitanyasailesh/DL-LAB/blob/master/lab2/documentation/6-2.png)
+![](https://github.com/chaitanyasailesh/DL-LAB/blob/master/lab2/documentation/6-3.png)
+![](https://github.com/chaitanyasailesh/DL-LAB/blob/master/lab2/documentation/6-4.png)
+
 
 
