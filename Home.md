@@ -1,14 +1,15 @@
                                     DEEP LEARNING LAB
-Team member 1:Chaitanya Sailesh Tondepu
+Team 7
+member 1:-Chaitanya Sailesh Tondepu
 
-class Id: 40
+ Id:- 40
 
-Team Member 2: Sai Krishna Teja Kunisetty
+member 2:- Sai Krishna Teja Kunisetty
 
-class Id: 17
-Team Member 3: Raziuddin Ahamed
+ Id:- 17
+member 3:- Raziuddin Ahamed
 
-class Id: 34
+ Id:- 34
 
 1.
 Implementing Linear Regression
