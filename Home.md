@@ -110,7 +110,7 @@ we observe decrease in accuracy and increase in loss.
 
 ![](https://github.com/chaitanyasailesh/DL-LAB/blob/master/lab2/documentation/2-12.png)
 
-(3)Convolutional Neural Network model 👎 
+(3)Convolutional Neural Network model
 Here we used spam dataset
 Convolutional Neural Network is an artificial one which don’t form a cycle between the nodes connections. In this network the research revealed that they had a receptive field in the cortex of the neurons.
  Here we used the spam data set . Here we used padding and label encoder. Label encoder changes the data from the csv file to the machine understandable language
