@@ -117,7 +117,7 @@ Convolutional Neural Network is an artificial one which don’t form a cycle bet
 
 ![](https://github.com/chaitanyasailesh/DL-LAB/blob/master/lab2/documentation/3-1.png)
 
-![](https://github.com/chaitanyasailesh/DL-LAB/blob/master/lab2/documentation/3-2.png)
+![](https://github.com/chaitanyasailesh/DL-LAB/blob/master/lab2/documentation/3-2(final).png)
 
 ![](https://github.com/chaitanyasailesh/DL-LAB/blob/master/lab2/documentation/3-3.png)
 
