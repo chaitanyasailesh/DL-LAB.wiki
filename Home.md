@@ -29,37 +29,55 @@ optimizer: SGD()
 learning rate: 0.1
 
 epochs: 25
-img1:-
-img2:-
+![](https://github.com/chaitanyasailesh/DL-LAB/blob/master/lab2/documentation/1.png)
+![](https://github.com/chaitanyasailesh/DL-LAB/blob/master/lab2/documentation/1-1.png)
+
 
 1a.
 Plots for Loss and MAE are visualised on the Tensorboard.
-img3:-
-img4:-
+Training
+![](https://github.com/chaitanyasailesh/DL-LAB/blob/master/lab2/documentation/1-2.png)
+Validation
+![](https://github.com/chaitanyasailesh/DL-LAB/blob/master/lab2/documentation/1-3.png)
 
 1b.
 i. when learning rate is changed from 0.1 to 0.01
 Loss increases slightly and accuracy decreases slightly.
-img5:-
-img6:-
-img7:-
+![](https://github.com/chaitanyasailesh/DL-LAB/blob/master/lab2/documentation/1-4.png)
+
+![](https://github.com/chaitanyasailesh/DL-LAB/blob/master/lab2/documentation/1-5.png)
+
+![](https://github.com/chaitanyasailesh/DL-LAB/blob/master/lab2/documentation/1-6.png)
 
 ii. when batch size is changed from 256 to 64
 Accuracy increases and loss decreases.
-img8:-
-img9:-
-img10:-
+![](https://github.com/chaitanyasailesh/DL-LAB/blob/master/lab2/documentation/1-7.png)
+
+![](https://github.com/chaitanyasailesh/DL-LAB/blob/master/lab2/documentation/1-8.png)
+
+![](https://github.com/chaitanyasailesh/DL-LAB/blob/master/lab2/documentation/1-9.png)
+
+![](https://github.com/chaitanyasailesh/DL-LAB/blob/master/lab2/documentation/1-10.png)
+
 
 iii. when optimizer is changed Adam to SGD
 Loss increases and Accuracy decreases.
-img11:-
-img12:-
-img13:-
+![](https://github.com/chaitanyasailesh/DL-LAB/blob/master/lab2/documentation/1-11.png)
+
+![](https://github.com/chaitanyasailesh/DL-LAB/blob/master/lab2/documentation/1-12.png)
+
+![](https://github.com/chaitanyasailesh/DL-LAB/blob/master/lab2/documentation/1-13.png)
+
+![](https://github.com/chaitanyasailesh/DL-LAB/blob/master/lab2/documentation/1-14.png)
 iv. when activation function is changed 'tanh' to 'sigmoid'
 Accuracy increases and loss decreases.
-img14:-
-img15:-
-img16:-
+![](https://github.com/chaitanyasailesh/DL-LAB/blob/master/lab2/documentation/1-15.png)
+
+![](https://github.com/chaitanyasailesh/DL-LAB/blob/master/lab2/documentation/1-16.png)
+
+![](https://github.com/chaitanyasailesh/DL-LAB/blob/master/lab2/documentation/1-17.png)
+
+![](https://github.com/chaitanyasailesh/DL-LAB/blob/master/lab2/documentation/1-18.png)
 
 
 2.
@@ -88,13 +106,16 @@ optimizer: Adam()
 learning rate: 0.01
 
 epochs: 100
-images:-
+![](https://github.com/chaitanyasailesh/DL-LAB/blob/master/lab2/documentation/2-1.png)
+
+![](https://github.com/chaitanyasailesh/DL-LAB/blob/master/lab2/documentation/2-2.png)
 
 2b.
 
 Plots for Loss and Accuracy are displayed on Tensorboard
+![](https://github.com/chaitanyasailesh/DL-LAB/blob/master/lab2/documentation/2-3.png)
 
-img:-
+
 2c.
 
 Changing 3 hyper parameters and observing the accuracy
@@ -102,13 +123,57 @@ Changing 3 hyper parameters and observing the accuracy
 i. when activation function is changed from 'softmax' to 'sigmoid'
 
 **Accuracy decreases **and loss increases.
-img
+![](https://github.com/chaitanyasailesh/DL-LAB/blob/master/lab2/documentation/2-4.png)
+
+![](https://github.com/chaitanyasailesh/DL-LAB/blob/master/lab2/documentation/2-5.png)
+
+![](https://github.com/chaitanyasailesh/DL-LAB/blob/master/lab2/documentation/2-6.png)
 
 ii.when epochs are decreased from 100 to 50
 Accuracy decreases and loss increases.
-img:-
+![](https://github.com/chaitanyasailesh/DL-LAB/blob/master/lab2/documentation/2-7.png)
+
+![](https://github.com/chaitanyasailesh/DL-LAB/blob/master/lab2/documentation/2-8.png)
+
+![](https://github.com/chaitanyasailesh/DL-LAB/blob/master/lab2/documentation/2-9.png)
 
 iii. when optimizer is changed from Adam to SGD
 Accurcacy decreases and loss increases.
+
+![](https://github.com/chaitanyasailesh/DL-LAB/blob/master/lab2/documentation/2-10.png)
+
+![](https://github.com/chaitanyasailesh/DL-LAB/blob/master/lab2/documentation/2-11.png)
+
+![](https://github.com/chaitanyasailesh/DL-LAB/blob/master/lab2/documentation/2-12.png)
+3.
+
+Build a CNN model to implement text classification
+
+Dataset used:- spam dataset
+
+two fields in the dataset :- category and message
+message is the text and category is the target column and then data preprocessing is done
+A CNN model is then created with 3 layers.
+activation functions: 'relu', 'relu', 'sigmoid'
+optimiser:-RMSprop
+batch size:-40
+epochs:-8
+Model is evaluated for accuracy and is saved finally.
+![](https://github.com/chaitanyasailesh/DL-LAB/blob/master/lab2/documentation/3-1.png)
+
+![](https://github.com/chaitanyasailesh/DL-LAB/blob/master/lab2/documentation/3-2.png)
+
+4.Build a LSTM model to implement text classification
+Dataset used:- spam dataset
+two fields in the dataset :- category and message
+message is the text and category is the target column and then data preprocessing is done
+optimiser:-adam
+Model is evaluated for accuracy and is saved finally.
+
+![](https://github.com/chaitanyasailesh/DL-LAB/blob/master/lab2/documentation/4-1.png)
+![](https://github.com/chaitanyasailesh/DL-LAB/blob/master/lab2/documentation/4-2.png)
+
+5. CNN is better model than LSTM to obtain better accuracy for text classification with almost same features (learning rate, epochs, batch size).
+6.
 
 
