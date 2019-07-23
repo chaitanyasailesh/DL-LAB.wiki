@@ -133,7 +133,9 @@ Here we used  lstm_out in the program which is used for the changing of vector s
 
 (5) CNN model is better for text classification when compared to LSTM since we got slightly better accuracy (98.2) for CNN where as LSTM has an accuracy of (98.1) when we took epoch size as 6 and batch size as 256 .
 
-6.
+(6) CNN’s are used here for their better accuracy.
+In Image classification for the CNN model the important phase is the acceptance of the image which we entered and the following class definitions.
+Immediately pooling layer is used for the reduction of parameters therefore computations reduced
 ![](https://github.com/chaitanyasailesh/DL-LAB/blob/master/lab2/documentation/6th.png)
   ![](https://github.com/chaitanyasailesh/DL-LAB/blob/master/lab2/documentation/6-2.png)
   ![](https://github.com/chaitanyasailesh/DL-LAB/blob/master/lab2/documentation/6-3.png)
